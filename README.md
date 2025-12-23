@@ -34,7 +34,7 @@ The repository will limit itself to:
 
 ## Overall plan
 
-- [ ] Create an HTML page with the target markup
+- [x] Create an HTML page with the target markup
 - [ ] Implement the `govuk-accordion-section` component
     - [ ] Enhance the initial markup
     - [ ] Prevent double initialisation
@@ -53,5 +53,9 @@ The repository will limit itself to:
 - [ ] Implement passing `i18n` messages from the `govuk-accordion` to the `govuk-accordion-section`
 - [ ] Implement receiving configuration in `govuk-accordion`
 
+## Decision points
 
+For a production implementation, we'll need to resolve the following decisions:
+
+- how to markup the internals of an element when no semantics are attached? `<div class="...">` or `<custom-tag-name>`?
     
